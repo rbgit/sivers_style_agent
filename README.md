@@ -16,7 +16,7 @@ A small reusable `AGENTS.md` for building apps in the style of `https://github.c
 
 ### OpenCode, Codex, Claude, or any other model
 - Use this file as your repo instructions, agent instructions, or paste it into the system prompt.
-- If possible, keep a local clone of `https://github.com/sivers/sivers` available so the model can inspect it directly.
+- If possible, keep a local clone of `https://github.com/sivers/sivers` available in a simple path such as `~/code/sivers` so the model can inspect it directly.
 
 ## Best results
 - Give the model a clear product goal.

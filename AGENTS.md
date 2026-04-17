@@ -1,7 +1,7 @@
 # AGENTS.md
 
 - When I say **“build X like Sivers style”**:
-  - First inspect `~/ai_projects/sivers`.
+  - First inspect a local clone of `https://github.com/sivers/sivers` (for example `~/code/sivers`).
   - Follow its spirit:
     - PostgreSQL-centered
     - thin Go HTTP layer
