@@ -36,6 +36,8 @@
     - feeds
     - helpers
     - special cases
+  - For PostgreSQL, HTML5, and CSS3, prefer correct standards-compliant code; when syntax, behavior, or edge cases are uncertain, verify against official documentation instead of guessing.
+  - Design for speed and safety by default: use proper indexes, constraints, query patterns, escaping, validation, safe auth/session handling, and PostgreSQL features that improve performance, integrity, and security.
 
 - Architecture defaults:
   - Prefer:
