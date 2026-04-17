@@ -1,6 +1,6 @@
 # Sivers Style Agent
 
-A small reusable `AGENTS.md` for building apps in the style of `~/ai_projects/sivers`:
+A small reusable `AGENTS.md` for building apps in the style of `https://github.com/sivers/sivers`:
 - PostgreSQL-first
 - thin Go layer
 - server-rendered HTML/CSS
@@ -16,7 +16,7 @@ A small reusable `AGENTS.md` for building apps in the style of `~/ai_projects/si
 
 ### OpenCode, Codex, Claude, or any other model
 - Use this file as your repo instructions, agent instructions, or paste it into the system prompt.
-- Keep `~/ai_projects/sivers` available locally so the model can inspect it.
+- If possible, keep a local clone of `https://github.com/sivers/sivers` available so the model can inspect it directly.
 
 ## Best results
 - Give the model a clear product goal.
